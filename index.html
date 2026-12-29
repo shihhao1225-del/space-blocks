@@ -81,6 +81,7 @@ dialog{border:0;border-radius:18px;background:var(--panel);color:var(--ink);padd
 </div>
 <dialog id="pick" aria-label="抽一間空屋"><div id="pickin"></div></dialog><dialog id="goald" aria-label="任務"><div id="goalin"></div></dialog><dialog id="dlg"><div id="more"></div></dialog>
 <p id="fail" hidden style="position:fixed;inset:auto 16px 40%;text-align:center;z-index:9">3D 開不起來。請換 Chrome 或 Safari，或重新整理一次。</p>
+<script>(()=>{let ok=0;try{const c=document.createElement('canvas');ok=c.getContext('webgl2')||c.getContext('webgl')}catch{}if(!ok){const b=document.getElementById('enter');b.addEventListener('click',()=>{b.querySelector('small').textContent='這個瀏覽器不能顯示 3D。請改用新版 Chrome、Edge 或 Safari，或到瀏覽器設定打開「硬體加速」。'});b.querySelector('small').textContent='這個瀏覽器目前不能顯示 3D'}})()</script>
 <script src="three.min.js"></script>
 <script src="game.js"></script>
 </body></html>
