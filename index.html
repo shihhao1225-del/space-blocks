@@ -2,7 +2,7 @@
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>空間積木</title>
-<meta name="description" content="像玩模型屋一樣擺家具的 3D 網頁：從玩具盒拿出床、衣櫃、矮櫃、書桌、門、窗，拖進臥室就會自動靠牆，擋到會提醒。首頁有空間積木和 3D CAD 兩個入口。3D room planner, furniture blocks, dollhouse, interior layout toy.">
+<meta name="description" content="像玩模型屋一樣擺家具的 3D 網頁：從玩具盒拿出床、衣櫃、矮櫃、書桌、門、窗，拖進臥室就會自動靠牆，擋到會提醒。3D room planner, furniture blocks, dollhouse, interior layout toy.">
 <!-- 3D 用 three.js r128（MIT） -->
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#dcdedb,#23292a);--panel:light-dark(#fbfbf9,#2d3536);--ink:light-dark(#22292b,#eef1ee);--soft:light-dark(#515c5e,#b4bfbd);--line:light-dark(#c9cecb,#465152);--chip:light-dark(#eceeeb,#3a4445);--go:light-dark(#1b7f50,#2f9a66);--red:light-dark(#b8301b,#ff9a86);--redbg:light-dark(#fbe3dd,#4a2b26)}
@@ -13,7 +13,7 @@ button,input,select{font:inherit;color:inherit}button{min-height:44px;min-width:
 button:active{transform:translateY(1px)}button:disabled{opacity:.4}button.go,button[aria-pressed=true]{background:var(--go);color:#fff}button.no{color:var(--red)}
 :focus-visible{outline:3px solid var(--go);outline-offset:2px}h1,h2,p{margin:0}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body>
+</style><style>@media(min-width:0){#home .door{grid-column:1/-1;justify-self:center;width:100%;max-width:480px}}</style></head><body>
 
 <style>
 #home{position:fixed;inset:0;overflow:auto;z-index:5;background:var(--bg);display:grid;align-content:center;justify-items:center;gap:22px;padding:calc(20px + env(safe-area-inset-top)) 16px calc(20px + env(safe-area-inset-bottom))}
@@ -26,10 +26,9 @@ button:active{transform:translateY(1px)}button:disabled{opacity:.4}button.go,but
 @media(max-height:480px){#home{gap:8px;align-content:start}.door span{height:42vh}.door img{max-height:40vh}}
 </style>
 <main id="home">
- <h1>今天要做什麼？</h1>
+ <h1>來擺一間房子吧</h1>
  <div class="two">
   <button class="door" id="enter"><span><img src="home-blocks.webp" alt="一戶住家的 3D 模型，床正要放進臥室"></span><b>空間積木</b><small>像擺模型屋一樣擺家具，不用登入</small></button>
-  <a class="door c" href="https://bg-ds718.tail5fbdfe.ts.net:8443" rel="noopener"><span><img src="home-cad.webp" alt="臥室的 CAD 平面圖"></span><b>3D CAD</b><small>平面圖變成 CAD 和 3D，上傳圖面時再登入</small></a>
  </div>
 </main>
 
